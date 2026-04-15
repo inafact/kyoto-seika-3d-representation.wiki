@@ -8,8 +8,6 @@ Blenderでは、画面のレイアウトや表示内容、多数のショート�
 
 ### 使用するBlenderのバージョン
 
-https://www.blender.org/download/
-
 - Blender 5.1系
   - 2026年4月時点での最新リリースは 5.1.1
 
